@@ -16,7 +16,7 @@ As we speak, users of Are we alone? are creating the training data for the machi
 <img src="/assets/img/eyu.png" alt="The Organizing Board in 2023 -  I'm front and center." style="float: right; margin-left: 20px; margin-bottom: 10px; max-width: 300px;">
 <figcaption style="float: right; clear: right; margin-right: 20px; max-width: 300px; text-align: center;">The Exploring Your Universe Organizing Board in 2023 - I'm front and center.</figcaption>
 
-[Exploring Your Universe](exploringyouruniverse.ucla.edu) is UCLA's largest science fair. For the past three years, I have helped run the event, most recently as the coordinator of our 74 science fair booths. It is estimated that over 10,000 people attend the event each year.
+[Exploring Your Universe](exploringyouruniverse.ucla.edu) is UCLA's largest science fair. For five years, I have helped run the event -- serving as Publicity Chair (2022), Volunteer Coordinator (2023), Booth Coordinator (2024), and President (2025, 2026). It is estimated that over 10,000 people attend the event each year.
 
 I truly believe that EYU represents the best kind of outreach. We bring science up close and personal to kids from all over LA, especially those from low-income areas. EYU funds transportation to bring these children to campus, provides meals for the day, and supplies our booths so that every child can take a bit of science home with them. We also give them all a tour of UCLA and encourage them to pursue higher education, if that's what they'd like to do.
 
