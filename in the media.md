@@ -4,41 +4,28 @@ title: In the Media
 permalink: /media/
 ---
 
-My dream is to become a science communicator, sharing my passion for science and SETI with the world. Here are some of my favorite moments when I’ve had the chance to bring that dream to life!
+## Talks and Media
 
-In 2023, [Ben Paul,](https://physicalsciences.ucla.edu/person/benjamin-paul/) the Director of Communications for the UCLA Division of Physical Sciences, helped me write an autobiographical piece on my story as a third-generation UCLA student. The article is available in [English](https://physicalsciences.ucla.edu/three-generations-of-bruins/) and [Mandarin](https://physicalsciences.ucla.edu/%e5%9c%a8%e8%87%aa%e5%b7%b1%e7%9a%84%e6%a0%b9%e4%b8%8a%e8%8c%81%e5%a3%ae%e6%88%90%e9%95%bf/).
+- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the Centennial Anniversary of the Los Angeles Astronomical Society](https://www.laas100.org/) (2026)
+- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the General Meeting of the Los Angeles Astronomical Society](https://www.laas.org/griffith-observatory-1) (2026)
+- Invited Speaker, “Are we alone in the universe?”, [New Zealand Astrobiology Network Trust](https://events.humanitix.com/earth-day-seti-event) (2026)
+- Featured Scientist, [“AI at NASA: Unlocking the Future of Exploration”](https://www.youtube.com/watch?v=Qbe0jpLj4H4), Learn with NASA
+- Content Creator, Reel to advertise Grad Slam, UCLA Division of Graduate Education (2026)
+- Panelist, “A Conversation with UCLA Graduate Students”, UCLA Division of Graduate Education for Admitted Student Days (2023–)
+- Featured Host, [UCLA College](https://www.college.ucla.edu/) (May 2026–)
+- Audience Choice Winner, [UCLA Grad Slam 2025](https://www.youtube.com/watch?v=CeI9x9R1Xbk), “The Search for Extraterrestrial Intelligence”
+- Host, [Exploring Your Universe Radio Show](https://open.spotify.com/show/27eEBrRFjWu0jJs6Iq6ZL6) (2025–)
+- Top 10 Finalist, [UCLA Grad Slam](https://www.youtube.com/watch?v=SH6VolQZjGU) (2024)
+- Guest, [Space Nina Show](https://www.youtube.com/@spaceninashow) (2026)
+- Guest, Soft Sounds from Other Worlds (2024, 2025)
+- Guest, [SETI Live, “Drifting Signals: New Boundaries for Radio Technosignatures”](https://www.youtube.com/watch?v=-3jbuS9Xb2c) (2024)
+- Guest, [Cosmic Career Chats](https://www.youtube.com/watch?v=ndy9ARkiUCg) (2024)
+- Guest, [Planetary Radio](https://www.planetary.org/planetary-radio/2023-are-we-alone-seti) (2023)
+- Speaker, [UCLA SETI Webinar](https://www.youtube.com/watch?v=p3jCF98Rkho) (2023)
+- Host, [UCSD Physical Sciences Instagram](https://www.instagram.com/ucsdphysicalsciences/) (2021–2022)
 
-<figure style="display: block; margin: 20px auto; width: 300px;">
-  <img src="/assets/img/growingmyownroots.png" alt="Three generations of Bruins - my grandfather, my father, and me." width="300">
-  <figcaption>Three generations of Bruins - my grandfather, my father, my mother, my uncle, and me. After we took this photo, my brother got accepted to UCLA as an undergrad! This is our first time going to the same school!</figcaption>
-</figure>
+## Print
 
-I did a quick little interview with the [Cosmic Leap Foundation](https://www.cosmic-leap.org/) where I spoke about my journey overcoming sterotypes and becoming a SETI researcher.
-
-<div style="display: flex; justify-content: center;">
-    <iframe 
-        width="560" 
-        height="315"
-        src="https://www.youtube.com/embed/ndy9ARkiUCg"
-        title="Cosmic Career Chat with Megan Grace Li"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-    </iframe>
-</div>
-
-<br>
-
-I was a finalist in UCLA's Grad Slam 2024, a speaking competition for graduate students in which you have exactly 3 minutes to explain your dissertation. Though I did not win, this is one of the best talks I have ever given, and I am so grateful I got to have this experience.
-
-<div style="display: flex; justify-content: center;">
-    <iframe 
-        width="560" 
-        height="315"
-        src="https://www.youtube.com/embed/SH6VolQZjGU?list=PLfGuwpKK-zOL7-Mzkkf6-ojr-CmhLQpaO"
-        title="UCLA Grad Slam 2024 - Megan Grace Li"
-        frameborder="0"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-    </iframe>
-</div>
+- [“That Time When I Lost Grad Slam (Twice)”](https://epss.ucla.edu/wp-content/uploads/2026/02/epss_2025_newsletter_web.pdf), UCLA EPSS Newsletter Contest Winner, p. 25 (2025)
+- [“Every Day Is Your Birthday”](https://epss.ucla.edu/wp-content/uploads/2026/02/epss_2025_newsletter_web.pdf), UCLA EPSS Newsletter, p. 10 (2025)
+- “Growing My Own Roots”, [UCLA Physical Sciences](https://physicalsciences.ucla.edu/three-generations-of-bruins/) ([Mandarin](https://physicalsciences.ucla.edu/%e5%9c%a8%e8%87%aa%e5%b7%b1%e7%9a%84%e6%a0%b9%e4%b8%8a%e8%8c%81%e5%a3%ae%e6%88%90%e9%95%bf/)) and [UCLA EPSS](https://epss.ucla.edu/growing-my-own-roots-epss-phd-student-megan-lis-story/) (2023)
