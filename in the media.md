@@ -12,7 +12,7 @@ My dream is to become a science communicator. Here are some of my favorite momen
 - Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the General Meeting of the Los Angeles Astronomical Society](https://www.youtube.com/live/qMtzl1GMiRU?t=488) (2026)
 - Invited Speaker, “Are we alone in the universe?”, [New Zealand Astrobiology Network Trust](https://events.humanitix.com/earth-day-seti-event) (2026)
 - Featured Scientist, [“AI at NASA: Unlocking the Future of Exploration”](https://www.youtube.com/watch?v=Qbe0jpLj4H4), Learn with NASA
-- Content Creator, Reel to advertise Grad Slam, UCLA Division of Graduate Education (2026)
+- Content Creator, [Reel to advertise Grad Slam](https://www.instagram.com/p/DTv2IIekjX3/), UCLA Division of Graduate Education (2026)
 - Panelist, “A Conversation with UCLA Graduate Students”, UCLA Division of Graduate Education for Admitted Student Days (2023–)
 - Featured Host, [UCLA College](https://www.college.ucla.edu/) (May 2026–)
 - Audience Choice Winner, [UCLA Grad Slam](https://www.youtube.com/watch?v=CeI9x9R1Xbk), “The Search for Extraterrestrial Intelligence” (2025)
