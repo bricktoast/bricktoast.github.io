@@ -8,8 +8,8 @@ My dream is to become a science communicator. Here are some of my favorite momen
 
 ## Talks and Media
 
-- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the Centennial Anniversary of the Los Angeles Astronomical Society](https://www.laas100.org/) (2026)
-- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the General Meeting of the Los Angeles Astronomical Society](https://www.laas.org/griffith-observatory-1) (2026)
+- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the Centennial Anniversary of the Los Angeles Astronomical Society](https://youtu.be/0mALCSdP17o?t=40) (2026)
+- Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the General Meeting of the Los Angeles Astronomical Society](https://www.youtube.com/live/qMtzl1GMiRU?t=488) (2026)
 - Invited Speaker, “Are we alone in the universe?”, [New Zealand Astrobiology Network Trust](https://events.humanitix.com/earth-day-seti-event) (2026)
 - Featured Scientist, [“AI at NASA: Unlocking the Future of Exploration”](https://www.youtube.com/watch?v=Qbe0jpLj4H4), Learn with NASA
 - Content Creator, Reel to advertise Grad Slam, UCLA Division of Graduate Education (2026)
