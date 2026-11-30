@@ -42,7 +42,8 @@ header:
       - name: About  # <-- about.md
       - name: Dissertation Email List  # <-- dissertation-email-list.md
       - name: Outreach  # <-- outreach.md
-      - name: In the Media  # <-- video-appearances.md
+      - name: In the Media
+        slug: /media
       - name: CV  # <-- cv.md
 
 footer:

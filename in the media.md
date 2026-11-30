@@ -1,10 +1,16 @@
+---
+layout: default
+title: In the Media
+permalink: /media/
+---
+
 My dream is to become a science communicator, sharing my passion for science and SETI with the world. Here are some of my favorite moments when I’ve had the chance to bring that dream to life!
 
 In 2023, [Ben Paul,](https://physicalsciences.ucla.edu/person/benjamin-paul/) the Director of Communications for the UCLA Division of Physical Sciences, helped me write an autobiographical piece on my story as a third-generation UCLA student. The article is available in [English](https://physicalsciences.ucla.edu/three-generations-of-bruins/) and [Mandarin](https://physicalsciences.ucla.edu/%e5%9c%a8%e8%87%aa%e5%b7%b1%e7%9a%84%e6%a0%b9%e4%b8%8a%e8%8c%81%e5%a3%ae%e6%88%90%e9%95%bf/).
 
 <figure style="display: block; margin: 20px auto; width: 300px;">
   <img src="/assets/img/growingmyownroots.png" alt="Three generations of Bruins - my grandfather, my father, and me." width="300">
-  <figcaption>Three generations of Bruins - my grandfather, my father, my mother, my uncle, and me.</figcaption>
+  <figcaption>Three generations of Bruins - my grandfather, my father, my mother, my uncle, and me. After we took this photo, my brother got accepted to UCLA as an undergrad! This is our first time going to the same school!</figcaption>
 </figure>
 
 I did a quick little interview with the [Cosmic Leap Foundation](https://www.cosmic-leap.org/) where I spoke about my journey overcoming sterotypes and becoming a SETI researcher.
