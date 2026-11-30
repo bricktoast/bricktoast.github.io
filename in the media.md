@@ -6,7 +6,17 @@ permalink: /media/
 
 My dream is to become a science communicator. Here are some of my favorite moments when I’ve had the chance to bring that dream to life!
 
-I am so honored to have been chosen as the first-ever host of [UCLA College](https://www.college.ucla.edu). I think it is the coolest thing I have ever done. I wanted to be a Bruin for as long as I can remember, and I wrote about finally getting here in [Growing My Own Roots](https://physicalsciences.ucla.edu/three-generations-of-bruins/). To be the face of UCLA College still feels a little unreal. 
+I am so honored to have been chosen as the first-ever host of [UCLA College](https://www.college.ucla.edu). I think it is the coolest thing I have ever done. I wanted to be a Bruin for as long as I can remember, and I wrote about finally getting here in [Growing My Own Roots](https://physicalsciences.ucla.edu/three-generations-of-bruins/). To be the face of UCLA College still feels a little unreal.
+
+<figure style="display: block; margin: 20px auto; width: 360px;">
+  <a href="https://www.college.ucla.edu/">
+    <img src="/assets/img/thecollegeisme.png" alt="The College is Me: Megan Grace Li, on the UCLA College homepage." width="360">
+  </a>
+</figure>
+
+
+Having grown up in Los Angeles, it was also something of a rite of passage for me to get to speak at Griffith Observatory. I'm grateful to have gotten to do so twice now -- once in a more casual, [10-minute talk](https://youtu.be/0mALCSdP17o?t=40) at the Centennial Anniversary of the Los Angeles Astronomical Society, and again in a more formal, heavier [40-minute lecture](https://www.youtube.com/live/qMtzl1GMiRU?t=488) at the July 2026 general meeting of the Los Angeles Astronomical Society. 
+
 
 ## Talks and Media
 
