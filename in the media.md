@@ -15,7 +15,7 @@ My dream is to become a science communicator. Here are some of my favorite momen
 - Content Creator, Reel to advertise Grad Slam, UCLA Division of Graduate Education (2026)
 - Panelist, “A Conversation with UCLA Graduate Students”, UCLA Division of Graduate Education for Admitted Student Days (2023–)
 - Featured Host, [UCLA College](https://www.college.ucla.edu/) (May 2026–)
-- Audience Choice Winner, [UCLA Grad Slam 2025](https://www.youtube.com/watch?v=CeI9x9R1Xbk), “The Search for Extraterrestrial Intelligence”
+- Audience Choice Winner, [UCLA Grad Slam](https://www.youtube.com/watch?v=CeI9x9R1Xbk), “The Search for Extraterrestrial Intelligence” (2025)
 - Host, [Exploring Your Universe Radio Show](https://open.spotify.com/show/27eEBrRFjWu0jJs6Iq6ZL6) (2025–)
 - Top 10 Finalist, [UCLA Grad Slam](https://www.youtube.com/watch?v=SH6VolQZjGU) (2024)
 - Guest, [Space Nina Show](https://www.youtube.com/@spaceninashow) (2026)
