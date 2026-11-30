@@ -6,6 +6,8 @@ permalink: /media/
 
 My dream is to become a science communicator. Here are some of my favorite moments when I’ve had the chance to bring that dream to life!
 
+I am so honored to have been chosen as the first-ever host of [UCLA College](https://www.college.ucla.edu). I think it is the coolest thing I have ever done. I wanted to be a Bruin for as long as I can remember, and I wrote about finally getting here in [Growing My Own Roots](https://physicalsciences.ucla.edu/three-generations-of-bruins/). To be the face of UCLA College still feels a little unreal. 
+
 ## Talks and Media
 
 - Invited Speaker, “Are we alone in the universe?”, [Griffith Observatory for the Centennial Anniversary of the Los Angeles Astronomical Society](https://youtu.be/0mALCSdP17o?t=40) (2026)
