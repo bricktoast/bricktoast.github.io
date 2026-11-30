@@ -19,7 +19,7 @@ My dream is to become a science communicator. Here are some of my favorite momen
 - Host, [Exploring Your Universe Radio Show](https://open.spotify.com/show/27eEBrRFjWu0jJs6Iq6ZL6) (2025–)
 - Top 10 Finalist, [UCLA Grad Slam](https://www.youtube.com/watch?v=SH6VolQZjGU) (2024)
 - Guest, [Space Nina Show](https://youtu.be/SR_gX4XKqM4) (2026)
-- Guest, Soft Sounds from Other Worlds (2024, 2025)
+- Guest, [Soft Sounds from Other Worlds](https://open.spotify.com/episode/4DTSsu1uXSHtMrhKxZ6yLu) (2024, 2025)
 - Guest, [SETI Live, “Drifting Signals: New Boundaries for Radio Technosignatures”](https://www.youtube.com/watch?v=-3jbuS9Xb2c) (2024)
 - Guest, [Cosmic Career Chats](https://www.youtube.com/watch?v=ndy9ARkiUCg) (2024)
 - Guest, [Planetary Radio](https://www.planetary.org/planetary-radio/2023-are-we-alone-seti) (2023)
