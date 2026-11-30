@@ -16,11 +16,13 @@ As we speak, users of Are we alone? are creating the training data for the machi
 <img src="/assets/img/eyu.png" alt="The Organizing Board in 2023 -  I'm front and center." style="float: right; margin-left: 20px; margin-bottom: 10px; max-width: 300px;">
 <figcaption style="float: right; clear: right; margin-right: 20px; max-width: 300px; text-align: center;">The Exploring Your Universe Organizing Board in 2023 - I'm front and center.</figcaption>
 
-[Exploring Your Universe](exploringyouruniverse.ucla.edu) is UCLA's largest science fair. For five years, I have helped run the event -- serving as Publicity Chair (2022), Volunteer Coordinator (2023), Booth Coordinator (2024), and President (2025, 2026). It is estimated that over 10,000 people attend the event each year.
+[Exploring Your Universe](exploringyouruniverse.ucla.edu) is UCLA's largest science fair. I have been part of it since my first day on campus, serving as Publicity Chair in 2022, Volunteer Coordinator in 2023, and Booth Coordinator in 2024 before becoming President in 2025 and 2026.
 
-I truly believe that EYU represents the best kind of outreach. We bring science up close and personal to kids from all over LA, especially those from low-income areas. EYU funds transportation to bring these children to campus, provides meals for the day, and supplies our booths so that every child can take a bit of science home with them. We also give them all a tour of UCLA and encourage them to pursue higher education, if that's what they'd like to do.
+As President, I worked on ways for more people to take part in EYU, and on making the day itself bigger. I started our first podcast and hosted it. I launched an undergraduate internship program and a high school volunteer program. I expanded the fair into the Mathias Botanical Garden, and we hosted DIYNamics, our interactive audience-participation demonstration, for the first time.
 
-EYU is run by grad students committed to giving every child a fair chance at exploring science. We’ve all been that child, curious and hopeful, and we’re incredibly fortunate to now do what we’re passionate about.
+The event grew alongside that work. In my last year we had a booth team of four and 85 booths, two volunteer coordinators and just over 600 volunteers, and about 17,000 people coming, up from 8,000 in 2024. When funding for science first came under threat, I opened a board meeting with one rule: we could scale anything else back, but the bus program stayed. We charter buses so students from schools across Los Angeles can come straight to UCLA, especially kids who don't yet know that they love science. That year, 300 middle and high school students came with the program, up from 120 the year before.
+
+It is bittersweet to leave EYU in the hands of UCLA's graduate students. I will be back. Someday, I hope, with children of my own, so I can show them what my friends and I built here.
 
 ## Earth, Planetary, and Space Science Family Mentorship Program (EFMP)
 
