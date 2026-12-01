@@ -12,3 +12,5 @@ I'm Megan, and I am a graduate student at the University of California, Los Ange
 **I'm passionate about building connections, whether that's between nodes in networks, between us and potential extraterrestrial life, or between you and the wonders of science.**
 
 My [ORCID](https://orcid.org/0000-0002-3012-4261) and [Google Scholar](https://scholar.google.com/citations?authuser=1&user=ERx_CP0AAAAJ)
+
+Website icon designed by [sukepuke](instagram.com/sukepuke)
