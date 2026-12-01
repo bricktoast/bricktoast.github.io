@@ -15,8 +15,18 @@ I am so honored to have been chosen as the first-ever host of [UCLA College](htt
 </figure>
 
 
-Having grown up in Los Angeles, it was also something of a rite of passage for me to get to speak at Griffith Observatory. I'm grateful to have gotten to do so twice now -- once in a more casual, [10-minute talk](https://youtu.be/0mALCSdP17o?t=40) at the Centennial Anniversary of the Los Angeles Astronomical Society, and again in a more formal, heavier [40-minute lecture](https://www.youtube.com/live/qMtzl1GMiRU?t=488) at the July 2026 general meeting of the Los Angeles Astronomical Society. 
+Having grown up in Los Angeles, it was also something of a rite of passage for me to get to speak at Griffith Observatory. I'm grateful to have gotten to do so twice now -- once in a more casual, [10-minute talk](https://youtu.be/0mALCSdP17o?t=40) at the Centennial Anniversary of the Los Angeles Astronomical Society, and again in a more formal, heavier [40-minute lecture](https://www.youtube.com/live/qMtzl1GMiRU?t=488) at the July 2026 general meeting of the Los Angeles Astronomical Society.
 
+My podcast, the [Exploring Your Universe Radio Show](https://open.spotify.com/show/27eEBrRFjWu0jJs6Iq6ZL6) made the front page of the University of California. Their story, [“A future astronaut takes flight,”](https://www.universityofcalifornia.edu/news/future-astronaut-takes-flight) includes my interview with Brandon Lazard. The EYU Radio Show is my “love letter to the incredible volunteers behind UCLA’s biggest science fair.” I host it as DJ Stellar Cloud. Please reach out if you have ever volunteered at an EYU and would like to be considered as a guest. 
+
+<figure style="display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; margin: 20px auto;">
+  <a href="https://www.universityofcalifornia.edu/news/future-astronaut-takes-flight">
+    <img src="/assets/img/eyu-radio-uc.png" alt="The University of California front page, featuring the Exploring Your Universe Radio interview with Brandon Lazard." width="300">
+  </a>
+  <a href="https://www.universityofcalifornia.edu/news/future-astronaut-takes-flight">
+    <img src="/assets/img/eyu-radio-uc-story.png" alt="The University of California story, A future astronaut takes flight." width="300">
+  </a>
+</figure>
 
 ## Talks and Media
 
