@@ -13,4 +13,4 @@ I'm Megan, and I am a graduate student at the University of California, Los Ange
 
 My [ORCID](https://orcid.org/0000-0002-3012-4261) and [Google Scholar](https://scholar.google.com/citations?authuser=1&user=ERx_CP0AAAAJ)
 
-Website icon designed by [sukepuke](instagram.com/sukepuke)
+Website icon designed by [sukepuke](https://instagram.com/sukepuke)
